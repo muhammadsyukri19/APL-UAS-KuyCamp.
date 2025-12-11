@@ -1,0 +1,1 @@
+// File ini sudah tidak digunakan lagi. Semua konfigurasi global sudah dipindahkan ke SistemReservasi.
